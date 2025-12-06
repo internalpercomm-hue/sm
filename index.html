@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Emotional Wellness</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HOME SCREEN -->
+<section id="homeScreen" class="screen active">
+  <header>
+    <img src="sleepwell-logo.png" class="logo">
+  </header>
+
+  <h1 class="title">Emotional Wellness</h1>
+
+  <div class="cards">
+
+    <div class="card" onclick="openWheel()">
+      <img src="emotion-wheel-thumb.png" class="thumb">
+      <p>Emotional Wheel</p>
+    </div>
+
+    <div class="card">
+      <img src="placeholder.png" class="thumb">
+      <p>Coming Soon</p>
+    </div>
+
+  </div>
+</section>
+
+
+
+<!-- Replace only Emotional Wheel section inside your original main HTML -->
+<section id="emotional-wheel" class="screen hidden">
+  <header>
+    <img src="logo.png" class="logo">
+    <h1>Emotional Wheel</h1>
+    <p class="subtitle">Tap a segment to explore how you feel</p>
+  </header>
+
+  <div class="wheel-container">
+    <img src="emotion-wheel-base.svg" id="wheel" usemap="#map">
+    <map name="map">
+      <area coords="320,20,480,200" shape="poly" onclick="openEmotion('happy')">
+      <area coords="20,200,200,480" shape="poly" onclick="openEmotion('sad')">
+      <area coords="200,480,480,620" shape="poly" onclick="openEmotion('angry')">
+      <area coords="480,200,620,480" shape="poly" onclick="openEmotion('fearful')">
+      <area coords="200,20,320,200" shape="poly" onclick="openEmotion('surprised')">
+      <area coords="20,20,200,200" shape="poly" onclick="openEmotion('bad')">
+      <area coords="480,20,620,200" shape="poly" onclick="openEmotion('disgusted')">
+    </map>
+  </div>
+
+  <div id="emotion-list"></div>
+  <button onclick="home()" class="back">Back to Home</button>
+</section>
+
+
+
+<!-- EMOTION DETAIL SCREEN -->
+<section id="emotionDetail" class="screen">
+
+<header class="topbar">
+  <button class="back" onclick="closeEmotion()">←</button>
+  <h2 id="emotionTitle"></h2>
+</header>
+
+<div class="detail-body">
+
+  <div class="card-block">
+    <h3>What does it feel like?</h3>
+    <p id="emotionMeaning"></p>
+  </div>
+
+  <div class="card-block">
+    <h3>Why does it happen?</h3>
+    <p id="emotionWhy"></p>
+  </div>
+
+  <div class="card-block">
+    <h3>How to deal with it</h3>
+    <ul id="emotionHelp"></ul>
+  </div>
+
+  <div class="card-block">
+    <h3>Try this right now</h3>
+    <ul id="emotionExercises"></ul>
+  </div>
+
+  <h3>Suggested Videos</h3>
+  <div id="emotionVideos" class="video-scroll"></div>
+
+</div>
+
+</section>
+
+<script src="app.js"></script>
+</body>
+</html>

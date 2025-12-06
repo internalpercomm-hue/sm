@@ -1,0 +1,134 @@
+/* GENERAL */
+body{
+  margin:0;
+  font-family: system-ui, sans-serif;
+  background:#f7f7ff;
+  color:#111;
+}
+
+.screen{display:none; padding:20px;}
+.screen.active{display:block;}
+
+.logo{width:130px; margin:20px auto; display:block;}
+.title{text-align:center; font-size:28px; margin-top:10px;}
+
+/* HOME CARDS */
+.cards{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:25px;
+  margin-top:40px;
+}
+
+.card{
+  width:150px;
+  background:#fff;
+  padding:15px;
+  border-radius:12px;
+  text-align:center;
+  cursor:pointer;
+  box-shadow:0 4px 14px rgba(0,0,0,.08);
+}
+
+.card img.thumb{width:100%; border-radius:10px;}
+
+/* TOP BAR */
+.topbar{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+.back{
+  border:none;
+  background:none;
+  font-size:22px;
+  cursor:pointer;
+}
+
+/* ============= EMOTIONAL WHEEL ============= */
+#wheelScreen{display:none;}
+#wheelScreen.active{display:block;}
+
+.wheel-wrap{
+  width:340px;
+  height:340px;
+  margin:35px auto;
+  position:relative;
+}
+
+#emotionWheelBase{
+  width:100%;
+  height:100%;
+  border-radius:50%;
+  display:block;
+}
+
+/* click zones - invisible but clickable */
+.petal{
+  position:absolute;
+  width:110px;
+  height:150px;
+  background:transparent;
+  border:none;
+  cursor:pointer;
+}
+
+/* perfect petal mapping */
+.happy{ top:-10px; left:115px; }
+.surprised{ top:55px; right:-5px; }
+.bad{ bottom:55px; right:-5px; }
+.fearful{ bottom:-10px; left:115px; }
+.angry{ bottom:55px; left:-5px; }
+.disgusted{ top:55px; left:-5px; }
+.sad{ top:140px; left:115px; }
+
+/* emotion list display */
+#emotionList{
+  margin-top:20px;
+  text-align:center;
+}
+#emotionList button{
+  background:#fff;
+  border-radius:8px;
+  border:none;
+  margin:6px;
+  padding:7px 14px;
+  font-size:14px;
+  cursor:pointer;
+  box-shadow:0 2px 8px rgba(0,0,0,.07);
+}
+
+/* ========== DETAIL SCREEN ========== */
+#emotionDetail{display:none;}
+#emotionDetail.active{display:block;}
+
+.detail-body{padding-bottom:40px;}
+
+.card-block{
+  background:#fff;
+  padding:15px;
+  margin-bottom:14px;
+  border-radius:10px;
+  box-shadow:0 3px 10px rgba(0,0,0,.08);
+}
+
+/* videos */
+.video-scroll{
+  overflow-x:auto;
+  display:flex;
+  gap:12px;
+  padding-bottom:20px;
+}
+
+.video-scroll iframe{
+  width:240px;
+  height:130px;
+  border-radius:10px;
+}
+
+#emotional-wheel { text-align:center; padding:20px; }
+.wheel-container img { width:300px; max-width:80%; margin:20px auto; display:block; }
+#emotion-list { text-align:left; background:white; padding:15px; border-radius:10px; margin:20px auto; width:90%; }
+#emotion-list h2 { margin-top:0; }
+.back { width:90%; margin:20px auto; background:#3458ff; color:white; padding:15px; border:none; border-radius:10px; font-size:16px; }
